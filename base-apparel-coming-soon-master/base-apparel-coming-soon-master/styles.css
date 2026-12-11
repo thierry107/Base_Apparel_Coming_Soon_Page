@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Josefin Sans', sans-serif;
+    background-color: hsl(0, 100%, 98%);
+    color: hsl(0, 6%, 24%);
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+    min-height: 100vh;
+    padding: 50px 11.5%;
+
+    background:
+        url("images/bg-pattern-desktop.svg"),
+     linear-gradient(135deg, hsl(0, 0%, 100%), hsl(0, 100%, 98%));
+}
+
+.content header img {
+    display: block;
+    width: 158px;
+    max-width: 100%;
+    height: auto;
+}
+
+.message {
+    max-width: 445px;
+    margin: auto 0;
+}
+
+.message h1 {
+    font-size: 55px;
+    letter-spacing: 12px;
+    line-height: 1.1;
+    color: hsl(0, 6%, 24%);
+}
+
+.message h1 span {
+    color: hsl(0, 36%, 70%);
+    font-weight: 300;
+}
+
+.message p {
+    margin: 25px 0;
+    color: hsl(0, 36%, 70%);
+    line-height: 1.7;
+}
+
+form {
+    display: flex;
+    width: 100%;
+    max-width: 420px;
+    border: 1px solid hsl(0, 36%, 70%);
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+form input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px 20px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+}
+
+form button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 80px;
+    border: none;
+    background-color: #ce9797;
+    color:hsl(0, 100%, 98%);
+    font-size: 28px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color:hsl(0, 74%, 74%);
+}
+
+.hero {
+    flex: 0 0 42.5%;
+    min-width: 0;
+    min-height: 100vh;
+}
+
+.hero picture,
+.hero img {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.hero img {
+    object-fit: cover;
+    object-position: center;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    border: 0;
+}
+
+@media (max-width: 700px) {
+    .container {
+        position: relative;
+        flex-direction: column;
+    }
+
+    .content {
+        order: 2;
+        min-height: 0;
+        padding: 55px 25px 48px;
+        background: linear-gradient(135deg, hsl(0, 0%, 100%), hsl(0, 100%, 98%));
+    }
+
+    .content header {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        width: 100%;
+        height: 84px;
+        padding: 0 25px;
+        background-color: hsl(0, 0%, 100%);
+    }
+
+    .content header img {
+        width: 100px;
+    }
+
+    .hero {
+        flex: 0 0 auto;
+        order: 1;
+        width: 100%;
+        min-height: 0;
+        height: auto;
+        margin-top: 84px;
+    }
+
+    .hero picture,
+    .hero img {
+        height: auto;
+    }
+
+    .message {
+        width: 100%;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .message h1 {
+        font-size: 38px;
+        letter-spacing: 8px;
+    }
+
+    .message p {
+        margin: 25px 0;
+        font-size: 14px;
+    }
+
+    form {
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 350px) {
+    .message h1 {
+        font-size: 34px;
+        letter-spacing: 6px;
+    }
+}
